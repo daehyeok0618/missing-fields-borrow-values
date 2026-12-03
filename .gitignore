@@ -14,3 +14,5 @@ experiments/hw2_missing_fields/audit/primary_report_before_null_diagnostic.md
 experiments/hw2_year_generalization/results/salary_year_comparison.csv
 experiments/hw2_year_generalization/figures/salary_year_comparison.*
 paper/figures/*_preview.png
+# written by paper/analysis/hw3_tables.py --out paper/tables
+paper/tables/

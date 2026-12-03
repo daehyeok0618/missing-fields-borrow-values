@@ -1,0 +1,1218 @@
+[
+  {
+    "base_id": "WIKI01",
+    "sector": "optics",
+    "reviewed": false,
+    "target": {
+      "name": "Olympus Corporation",
+      "founding_year": 1919,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387173142",
+      "source_title": "Olympus Corporation",
+      "revision_timestamp_utc": "2026-11-22T22:16:32Z",
+      "founding_evidence": "{{Start date and age|df=yes|1919|10|12}} (as Takachiho Seisakusho)<br>[[Shinjuku]], Tokyo, Japan",
+      "edited_text": "Olympus Corporation is a Japanese manufacturer of optics and reprography products, headquartered in Hachioji, Tokyo. Olympus holds roughly a 70 percent share of the global endoscope market, estimated to be worth approximately US$2.5 billion.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Phase One",
+      "founding_year": 1994,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383612066",
+      "source_title": "Phase One (company)",
+      "revision_timestamp_utc": "2026-11-03T18:05:21Z",
+      "founding_evidence": "[[Denmark]] (1994)",
+      "edited_text": "Phase One A/S is a Danish company specializing in high-resolution digital imaging technology. The company develops camera systems and imaging solutions for aerial mapping and geospatial surveying, cultural heritage digitization, industrial inspection, security applications, space missions, and professional medium-format photography.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Konica Minolta",
+      "founding_year": 2003,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386328834",
+      "source_title": "Konica Minolta",
+      "revision_timestamp_utc": "2026-11-17T23:38:06Z",
+      "founding_evidence": "{{Start date and age|df=yes|2003|8|5}}",
+      "edited_text": "Konica Minolta, Inc. (Japanese: コニカミノルタ, Hepburn: Konika Minoruta) is a Japanese multinational technology company headquartered in Marunouchi, Chiyoda, Tokyo, with offices in 45 countries worldwide. The company manufactures business and industrial imaging products, including printers, multi-function printers (MFPs) and digital print systems for the production printing market.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI02",
+    "sector": "optics",
+    "reviewed": false,
+    "target": {
+      "name": "Ricoh",
+      "founding_year": 1936,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1380889724",
+      "source_title": "Ricoh",
+      "revision_timestamp_utc": "2026-10-18T15:30:27Z",
+      "founding_evidence": "{{start date and age|1936|02|06}}",
+      "edited_text": "Ricoh Company, Ltd. (株式会社リコー, Kabushiki-gaisha Rikō) is a Japanese multinational imaging and electronics company. Ricoh produces electronic products, primarily cameras and office equipment such as printers, photocopiers, fax machines, and projectors, and also offers Software as a Service (SaaS) document management applications such as DocumentMall, RicohDocs, GlobalScan, Print&Share, and MakeLeaps.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Hasselblad",
+      "founding_year": 1841,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388913683",
+      "source_title": "Hasselblad",
+      "revision_timestamp_utc": "2026-11-30T21:46:06Z",
+      "founding_evidence": "{{start date and age|1841}} in [[Gothenburg]], [[Sweden]]",
+      "edited_text": "Victor Hasselblad AB is a Swedish manufacturer of medium format cameras, photographic equipment and image scanners based in Gothenburg, Sweden. Perhaps the most famous use of the Hasselblad camera was during the Apollo program missions when the first humans landed on the Moon.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "GoPro",
+      "founding_year": 2002,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388101811",
+      "source_title": "GoPro",
+      "revision_timestamp_utc": "2026-11-26T16:23:20Z",
+      "founding_evidence": "{{Start date and age|2002}}",
+      "edited_text": "It manufactures action cameras and develops its own mobile apps and video-editing software. GoPro cameras are widely used for adventure sports, travel recording, and outdoor activities.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI03",
+    "sector": "optics",
+    "reviewed": false,
+    "target": {
+      "name": "Sony",
+      "founding_year": 1946,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388865370",
+      "source_title": "Sony",
+      "revision_timestamp_utc": "2026-11-30T15:45:31Z",
+      "founding_evidence": "{{sda|1946|05|07|df=yes}}<br />[[Nihonbashi]], Chūō, Tokyo, Japan",
+      "edited_text": "Sony Group Corporation is a Japanese multinational conglomerate headquartered at the Sony City building in Minato, Tokyo. The Sony Group is a highly diversified global conglomerate with businesses spanning video games, music, film and television, consumer electronics, technology, semiconductors, financial services and others.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Zeiss",
+      "founding_year": 1846,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387349890",
+      "source_title": "Zeiss (company)",
+      "revision_timestamp_utc": "2026-11-23T15:17:47Z",
+      "founding_evidence": "{{Start date and age|1846}} in [[Jena]], [[Saxe-Weimar-Eisenach]], [[German Confederation]]",
+      "edited_text": "Zeiss is active in four business segments with approximately equal revenue (Industrial Quality and Research, Medical Technology, Consumer Markets and Semiconductor Manufacturing Technology) in almost 50 countries, has 30 production sites and around 25 development sites worldwide. Carl Zeiss AG is the holding company for all subsidiaries within the Zeiss Group, of which Carl Zeiss Meditec AG is the only one that is traded on the stock market.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Panasonic",
+      "founding_year": 1918,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388852486",
+      "source_title": "Panasonic",
+      "revision_timestamp_utc": "2026-11-30T13:40:55Z",
+      "founding_evidence": "{{Start date and age|1918|03|7}}",
+      "edited_text": "Panasonic Holdings Corporation, colloquially known as Panasonic, is a Japanese multinational electronics manufacturer, headquartered in Kadoma, Osaka, Japan. It produces a wide range of products and services, including consumer electronics, rechargeable batteries, automotive and avionic systems, industrial equipment, as well as home renovation and construction.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI04",
+    "sector": "optics",
+    "reviewed": false,
+    "target": {
+      "name": "Sharp Corporation",
+      "founding_year": 1912,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383883600",
+      "source_title": "Sharp Corporation",
+      "revision_timestamp_utc": "2026-11-05T09:28:08Z",
+      "founding_evidence": "{{Start date and age|df=yes|1912|9|15}}<br />Tokyo, Japan",
+      "edited_text": "Sharp makes and has made throughout its history various different consumer electronic products, including kitchen appliances such as microwave ovens, cookers, washing machines and refrigerators; home appliances such as solar cells, vacuum cleaners, air purifiers dehumidifier and lighting; home and office devices such as printers, computer displays, TV sets, camcorders, VCRs, as well as calculators and various audio products such as radios, audio systems and wireless speakers.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses. Omitted a relative-time sentence whose reference event was outside the excerpt.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Epson",
+      "founding_year": 1942,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388799180",
+      "source_title": "Epson",
+      "revision_timestamp_utc": "2026-11-30T04:09:34Z",
+      "founding_evidence": "{{start date and age|1942|05|18}} (as Daiwa Kogyo, Ltd.)",
+      "edited_text": "Seiko Epson Corporation, commonly known as Epson, is a Japanese multinational corporation headquartered in Suwa, Nagano, Japan, and one of the world's largest manufacturers of printers and information- and imaging-related equipment. Its products include inkjet, dot matrix, thermal and laser printers for consumer, business and industrial use, scanners, laptop and desktop computers, video projectors, watches, smartglasses, industrial robots and automation equipment, amorphous alloy powders, MIM parts, semiconductors, crystal oscillators, sensing devices and other associated electronic components.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Tamron",
+      "founding_year": 1950,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386270203",
+      "source_title": "Tamron",
+      "revision_timestamp_utc": "2026-11-17T16:49:34Z",
+      "founding_evidence": "[[Saitama, Saitama|Saitama]], Japan (November 1, 1950)",
+      "edited_text": "Tamron Co., Ltd. (株式会社タムロン, Kabushiki-gaisha Tamuron) is a Japanese company manufacturing photographic lenses, optical components and commercial/industrial-use optics. Tamron Headquarters is located in Saitama City in the Saitama Prefecture of Japan.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI05",
+    "sector": "cars",
+    "reviewed": false,
+    "target": {
+      "name": "Volkswagen",
+      "founding_year": 1937,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388107752",
+      "source_title": "Volkswagen",
+      "revision_timestamp_utc": "2026-11-26T16:59:18Z",
+      "founding_evidence": "{{Start date and age|df=y|1937|05|28}} in [[Wolfsburg]], Germany",
+      "edited_text": "Volkswagen (German pronunciation: [ˈfɔlksˌvaːɡŋ̍] ), commonly abbreviated to VW, is a German automobile brand based in Wolfsburg, Lower Saxony, Germany. The name Volkswagen derives from the German words Volk ('people') and Wagen ('wagon'), meaning 'people's car', or more directly 'folk's wain (wagon)'.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Aston Martin",
+      "founding_year": 1913,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388454425",
+      "source_title": "Aston Martin",
+      "revision_timestamp_utc": "2026-11-28T07:13:17Z",
+      "founding_evidence": "{{start date and age|1913|01|15|df=y}}",
+      "edited_text": "Aston Martin Lagonda Global Holdings PLC is a British manufacturer of luxury sports cars and grand tourers. Their grand tourers and sports cars are regarded as a British cultural icon.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Subaru Corporation",
+      "founding_year": 1953,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1381190095",
+      "source_title": "Subaru Corporation",
+      "revision_timestamp_utc": "2026-10-20T15:41:10Z",
+      "founding_evidence": "{{Start date and age|1953|07|15}}",
+      "edited_text": "Subaru Corporation (株式会社SUBARU, Kabushiki-gaisha Subaru), formerly Fuji Heavy Industries, Ltd. (富士重工業株式会社, Fuji Jūkōgyō Kabushiki gaisha), is a Japanese multinational corporation and conglomerate primarily involved in both terrestrial and aerospace transportation manufacturing. The company's aerospace division is a defense contractor to the Japanese government, manufacturing Boeing and Lockheed Martin helicopters and airplanes under license.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI06",
+    "sector": "cars",
+    "reviewed": false,
+    "target": {
+      "name": "Hyundai Motor Company",
+      "founding_year": 1967,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388009647",
+      "source_title": "Hyundai Motor Company",
+      "revision_timestamp_utc": "2026-11-26T08:46:06Z",
+      "founding_evidence": "{{start date and age|1967|12|29|df=y}}",
+      "edited_text": "Currently, the company owns 33.88 percent of Kia Corporation, and owns a luxury cars subsidiary, Genesis. Headquartered at the Hyundai Motor Group complex in Seoul, Hyundai operates the world's largest single integrated automobile manufacturing facility in Ulsan, South Korea.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Volvo Cars",
+      "founding_year": 1927,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387010453",
+      "source_title": "Volvo Cars",
+      "revision_timestamp_utc": "2026-11-22T00:11:49Z",
+      "founding_evidence": "{{Start date and age|1927}}",
+      "edited_text": "Volvo Car AB (Swedish: [ˈvɔlːvʊ kɑːr oːˈbeː]), trading as Volvo Cars (Swedish: Volvo personvagnar, pronounced [ˈvɔlːvʊ pæˈʂuːnˌvɑŋːnar]; styled VOLVO in the company's logo), is a Swedish multinational manufacturer of luxury vehicles. The company's main marketing revolves around safety and its Swedish heritage and design.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Porsche",
+      "founding_year": 1931,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388906749",
+      "source_title": "Porsche",
+      "revision_timestamp_utc": "2026-11-30T20:53:18Z",
+      "founding_evidence": "{{Start date and age|df=yes|1931}} in [[Stuttgart]], [[Weimar Republic|Germany]]",
+      "edited_text": "Porsche AG, commonly known as Porsche, is a German automobile manufacturer specializing in luxury, high-performance sports cars, SUVs and sedans, headquartered in Stuttgart, Baden-Württemberg, Germany. The company is owned by Volkswagen AG, a controlling stake of which is owned by Porsche Automobil Holding SE, usually shortened to Porsche SE.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI07",
+    "sector": "cars",
+    "reviewed": false,
+    "target": {
+      "name": "Renault",
+      "founding_year": 1899,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388906878",
+      "source_title": "Renault",
+      "revision_timestamp_utc": "2026-11-30T20:54:25Z",
+      "founding_evidence": "{{start date and age|1899|2|25|df=y}}",
+      "edited_text": "The company produces a range of cars and vans; it has previously manufactured trucks, tractors, tanks, buses/coaches, aircraft and aircraft engines, as well as autorail vehicles. Headquartered in Boulogne-Billancourt, a suburb of Paris, the Renault group is made up of the namesake Renault marque along with subsidiaries Alpine, Dacia from Romania, and Mobilize.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Suzuki",
+      "founding_year": 1909,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388160916",
+      "source_title": "Suzuki",
+      "revision_timestamp_utc": "2026-11-26T21:23:58Z",
+      "founding_evidence": "{{Start date and age|df=yes|1909|10}} (as Suzuki Loom Works)",
+      "edited_text": "Suzuki Motor Corporation (Japanese: スズキ株式会社, Hepburn: Suzuki Kabushiki gaisha) is a Japanese multinational mobility manufacturer headquartered in Hamamatsu, Shizuoka. It manufactures automobiles, motorcycles, all-terrain vehicles (ATVs), outboard marine engines, wheelchairs and a variety of other small internal combustion engines.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Mazda",
+      "founding_year": 1920,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388909903",
+      "source_title": "Mazda",
+      "revision_timestamp_utc": "2026-11-30T21:18:16Z",
+      "founding_evidence": "{{Start date and age|1920|1|30}}",
+      "edited_text": "Mazda Motor Corporation (マツダ株式会社, Matsuda Kabushiki gaisha) is a Japanese multinational automotive manufacturer headquartered in Fuchū, Hiroshima, Japan. Mazda is known for its innovative technologies, such as the Wankel engine, the SkyActiv platform, and the Kodo Design language.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI08",
+    "sector": "cars",
+    "reviewed": false,
+    "target": {
+      "name": "Kia",
+      "founding_year": 1944,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387679598",
+      "source_title": "Kia",
+      "revision_timestamp_utc": "2026-11-25T02:29:33Z",
+      "founding_evidence": "{{start date and age|1944|5}}",
+      "edited_text": "Kia Corporation (Korean: 기아; pronounced [ki.a]) is a South Korean multinational automobile manufacturer headquartered in Seoul, South Korea.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Toyota",
+      "founding_year": 1937,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387651743",
+      "source_title": "Toyota",
+      "revision_timestamp_utc": "2026-11-25T00:15:16Z",
+      "founding_evidence": "{{start date and age|1937|08|28}}",
+      "edited_text": "Toyota Motor Corporation is a Japanese multinational automotive manufacturer headquartered in Toyota City, Aichi, Japan.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses. Retained the first sentence with its pronunciation parenthesis removed. Replaced Isuzu because its Wikipedia infobox used the product-naming year. Independent establishment source: https://global.toyota/en/company/profile/overview/",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Mitsubishi Motors",
+      "founding_year": 1970,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388910067",
+      "source_title": "Mitsubishi Motors",
+      "revision_timestamp_utc": "2026-11-30T21:19:15Z",
+      "founding_evidence": "{{start date and age|1970|04|22|df=yes}}",
+      "edited_text": "Mitsubishi Motors Corporation (三菱自動車工業株式会社, Mitsubishi Jidōsha Kōgyō KK; lit. 'Three Diamonds Automotive Industry Company', , Japanese pronunciation: [mitsɯꜜbiɕi]) is a Japanese multinational automobile manufacturer headquartered in Minato, Tokyo, Japan. Besides being part of the Renault–Nissan–Mitsubishi Alliance, it is also a part of Mitsubishi keiretsu, formerly the biggest industrial group in Japan.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI09",
+    "sector": "software",
+    "reviewed": false,
+    "target": {
+      "name": "Twilio",
+      "founding_year": 2008,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386265173",
+      "source_title": "Twilio",
+      "revision_timestamp_utc": "2026-11-17T16:15:50Z",
+      "founding_evidence": "{{start date and age|2008}} in [[Seattle]], Washington, U.S.",
+      "edited_text": "Twilio Inc. is an American cloud communications and customer engagement company based in San Francisco, California, which provides programmable communication tools for making and receiving phone calls, sending and receiving text messages, and performing other communication functions using conversational AI and its web service APIs.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "HubSpot",
+      "founding_year": 2006,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1385550014",
+      "source_title": "HubSpot",
+      "revision_timestamp_utc": "2026-11-13T22:11:57Z",
+      "founding_evidence": "{{Start date and age|2006|6}}",
+      "edited_text": "HubSpot, Inc. is an American customer relationship management firm operating as an unregistered data broker. HubSpot refers to itself as a marketing technology company that provides tools for social media marketing and search engine optimization.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Dropbox",
+      "founding_year": 2007,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388558833",
+      "source_title": "Dropbox",
+      "revision_timestamp_utc": "2026-11-28T20:00:38Z",
+      "founding_evidence": "{{Start date and age|2007|5}}",
+      "edited_text": "Dropbox is a file hosting service operated by the American company Dropbox, Inc., headquartered in San Francisco, California, that offers cloud storage, file synchronization, personal cloud, and client software. Dropbox has experienced criticism and generated controversy for issues including security breaches and privacy concerns.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI10",
+    "sector": "software",
+    "reviewed": false,
+    "target": {
+      "name": "Red Hat",
+      "founding_year": 1993,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386274064",
+      "source_title": "Red Hat",
+      "revision_timestamp_utc": "2026-11-17T17:19:07Z",
+      "founding_evidence": "{{Start date and age|1993|3}}",
+      "edited_text": "Red Hat, LLC (formerly Red Hat Software, Inc. and then Red Hat, Inc.) is an American software company that provides open source software products to enterprises and is an operating independent subsidiary of IBM. Red Hat has become associated to a large extent with its enterprise operating system Red Hat Enterprise Linux (RHEL).",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Docusign",
+      "founding_year": 2003,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387099260",
+      "source_title": "Docusign",
+      "revision_timestamp_utc": "2026-11-22T14:32:03Z",
+      "founding_evidence": "{{Start date and age|2003}}",
+      "edited_text": "Docusign, Inc. is an American software company headquartered in San Francisco, California that provides products for organizations to manage electronic agreements and contract lifecycle processes with electronic signatures and AI-supported data extraction on different devices. At the time of the IPO, the largest shareholders were venture investment firms Sigma Partners, Ignition Partners, and Frazier Technology Ventures, and former CEO Keith Krach was the largest individual shareholder.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "UiPath",
+      "founding_year": 2005,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384353657",
+      "source_title": "UiPath",
+      "revision_timestamp_utc": "2026-11-07T21:31:12Z",
+      "founding_evidence": "{{Start date and age|2005}} in [[Bucharest, Romania]]",
+      "edited_text": "UiPath Inc. is a Romanian-American multinational software company that develops artificial intelligence (AI) and agentic automation and orchestration software. The company's software enables the building and orchestration of AI agents to automate complex processes and workflows.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI11",
+    "sector": "software",
+    "reviewed": false,
+    "target": {
+      "name": "Autodesk",
+      "founding_year": 1982,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387616943",
+      "source_title": "Autodesk",
+      "revision_timestamp_utc": "2026-11-24T21:10:22Z",
+      "founding_evidence": "{{Start date and age|1982|1|30}}, in [[Mill Valley, California]], U.S.",
+      "edited_text": "Autodesk, Inc. is an American multinational software corporation that provides software products and services for the architecture, engineering, construction, manufacturing, media, education, and entertainment industries. Its U.S. offices are located in the states of California, Oregon, Colorado, Texas, Michigan, New Hampshire and Massachusetts.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Microsoft",
+      "founding_year": 1975,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1389000642",
+      "source_title": "Microsoft",
+      "revision_timestamp_utc": "2026-12-01T07:50:58Z",
+      "founding_evidence": "{{Start date and age|1975|04|04}} in {{Nowrap|[[Albuquerque, New Mexico]], U.S.}}",
+      "edited_text": "Microsoft Corporation is an American multinational technology conglomerate headquartered in Redmond, Washington. The company became influential in the rise of personal computers through software like Windows and has since expanded into areas such as Internet services, cloud computing, artificial intelligence, and video gaming, among others.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Workday, Inc.",
+      "founding_year": 2005,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388726856",
+      "source_title": "Workday, Inc.",
+      "revision_timestamp_utc": "2026-11-29T19:48:58Z",
+      "founding_evidence": "{{Start date and age|2005|03}}",
+      "edited_text": "Workday, Inc., is an American cloud-based provider of financial management, human capital management, and student information system software.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI12",
+    "sector": "software",
+    "reviewed": false,
+    "target": {
+      "name": "Palantir",
+      "founding_year": 2003,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388803061",
+      "source_title": "Palantir",
+      "revision_timestamp_utc": "2026-11-30T04:40:48Z",
+      "founding_evidence": "{{Start date and age|p=y|May 6, 2003}}",
+      "edited_text": "Palantir Technologies Inc. ( PAL-ən-TEER) is an American publicly traded company that develops data integration and analytics software. Palantir's customer base includes federal agencies, state and local governments, international organizations, and also private companies.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Intuit",
+      "founding_year": 1983,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388909403",
+      "source_title": "Intuit",
+      "revision_timestamp_utc": "2026-11-30T21:14:50Z",
+      "founding_evidence": "{{Start date and age|1983}}, in {{nowrap|[[Palo Alto, California]], US}}",
+      "edited_text": "Intuit Inc. is an American multinational financial technology company that develops financial software and services, including TurboTax and QuickBooks. Intuit has been the subject of reporting and regulatory actions related to US tax filing.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Salesforce",
+      "founding_year": 1999,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387389057",
+      "source_title": "Salesforce",
+      "revision_timestamp_utc": "2026-11-23T19:16:49Z",
+      "founding_evidence": "{{Start date and age|1999|3|8}}",
+      "edited_text": "Salesforce, Inc. is an American software company headquartered in San Francisco, California; the company develops customer relationship management (CRM) software and market it through a subscription business model (software as a service, SaaS).",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI13",
+    "sector": "hardware",
+    "reviewed": false,
+    "target": {
+      "name": "Seagate Technology",
+      "founding_year": 1978,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388910743",
+      "source_title": "Seagate Technology",
+      "revision_timestamp_utc": "2026-11-30T21:24:24Z",
+      "founding_evidence": "{{Start date and age|1978|11|1}} (as Shugart Technology)",
+      "edited_text": "Seagate Technology Holdings plc is an multinational data storage company with its headquarters in the United States. Today, Seagate, along with its competitor Western Digital, dominates the HDD market.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Logitech",
+      "founding_year": 1981,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384335868",
+      "source_title": "Logitech",
+      "revision_timestamp_utc": "2026-11-07T19:59:51Z",
+      "founding_evidence": "{{Start date and age|df=yes|1981|10|02}} in [[Apples, Vaud]], Switzerland",
+      "edited_text": "Logitech International S.A. ( LOJ-i-tek) is a Swiss multinational manufacturer of computer peripherals and software. Headquartered in Lausanne, Switzerland, the company is described as Swiss-American due to its operations in the United States, and it has offices throughout Europe, Asia, Oceania, and the Americas.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Cisco",
+      "founding_year": 1984,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386787781",
+      "source_title": "Cisco",
+      "revision_timestamp_utc": "2026-11-20T16:10:28Z",
+      "founding_evidence": "{{Start date and age|1984|12|10}} in [[San Francisco]], California, U.S.",
+      "edited_text": "Cisco Systems, Inc., doing business as Cisco (, SISS-koh), is an American multinational technology conglomerate corporation that develops, manufactures, and sells hardware, software, telecommunications equipment, and other high-technology services and products focused on networking, cybersecurity and AI. Cisco specializes in specific tech markets, such as the Internet of things (IoT), domain security, videoconferencing, and energy management, including products such as Webex, OpenDNS, Jabber, and Jasper.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI14",
+    "sector": "hardware",
+    "reviewed": false,
+    "target": {
+      "name": "Asus",
+      "founding_year": 1989,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388907799",
+      "source_title": "Asus",
+      "revision_timestamp_utc": "2026-11-30T21:02:23Z",
+      "founding_evidence": "{{Start date and age|1989|04|02|df=y}}",
+      "edited_text": "Asustek Computer Inc. (, , , ), doing business as Asus (stylized as ASUS), is a Taiwanese multinational computer, phone hardware and electronics manufacturer headquartered in Beitou District, Taipei, Taiwan. Its products include desktop computers, laptops, netbooks, mobile phones, networking equipment, monitors, Wi-Fi routers, projectors, motherboards, graphics cards, optical storage, multimedia products, peripherals, wearables, servers, workstations and tablet PCs.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Western Digital",
+      "founding_year": 1970,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388911605",
+      "source_title": "Western Digital",
+      "revision_timestamp_utc": "2026-11-30T21:30:47Z",
+      "founding_evidence": "{{start date and age|1970|4|23}} in [[Newport Beach, California]], U.S.",
+      "edited_text": "Western Digital Corporation, doing business as WD, is an American data storage company headquartered in San Jose, California.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Supermicro",
+      "founding_year": 1993,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386839176",
+      "source_title": "Supermicro",
+      "revision_timestamp_utc": "2026-11-20T23:06:35Z",
+      "founding_evidence": "{{Start date and age|1993}}",
+      "edited_text": "Super Micro Computer, Inc., doing business as Supermicro, is an American information technology company based in San Jose, California. The company is one of the largest producers of high-performance and high-efficiency servers, while also providing server management software, and storage systems for various markets, including enterprise data centers, cloud computing, artificial intelligence, 5G, and edge computing.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI15",
+    "sector": "hardware",
+    "reviewed": false,
+    "target": {
+      "name": "Arista Networks",
+      "founding_year": 2008,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388626619",
+      "source_title": "Arista Networks",
+      "revision_timestamp_utc": "2026-11-29T02:49:06Z",
+      "founding_evidence": "{{Start date and age|2008|10}}",
+      "edited_text": "Arista Networks, Inc. is an American provider of client to cloud networking services for large data center/AI, campus and routing environments.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Nvidia",
+      "founding_year": 1993,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388999646",
+      "source_title": "Nvidia",
+      "revision_timestamp_utc": "2026-12-01T07:43:47Z",
+      "founding_evidence": "{{start date and age|1993|4|5}}, in [[Sunnyvale, California]], U.S.",
+      "edited_text": "Nvidia Corporation ( en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Corsair Gaming",
+      "founding_year": 1994,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1380822740",
+      "source_title": "Corsair Gaming",
+      "revision_timestamp_utc": "2026-10-18T03:46:26Z",
+      "founding_evidence": "{{Start date and age|1994|1}}, in [[Fremont, California]], U.S. (as Corsair Microsystems)",
+      "edited_text": "Corsair Gaming, Inc. (stylized as CORSAIR) is an American computer peripherals and gaming brand headquartered in Milpitas, California. The company designs and sells a range of computer products, including high-speed DRAM modules, power supplies (PSUs), USB flash drives, CPU/GPU and case cooling, gaming peripherals (such as keyboards and computer mice), computer cases, solid-state drives (SSDs), and speakers.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI16",
+    "sector": "hardware",
+    "reviewed": false,
+    "target": {
+      "name": "Intel",
+      "founding_year": 1968,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388472416",
+      "source_title": "Intel",
+      "revision_timestamp_utc": "2026-11-28T09:04:19Z",
+      "founding_evidence": "{{start date and age|1968|7|18}}",
+      "edited_text": "Intel Corporation is an American multinational technology company headquartered in Santa Clara, California. It designs, manufactures, and sells computer components such as central processing units (CPUs) and related products for business and consumer markets.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Lenovo",
+      "founding_year": 1984,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388996598",
+      "source_title": "Lenovo",
+      "revision_timestamp_utc": "2026-12-01T07:20:53Z",
+      "founding_evidence": "{{start date and age|df=y|1984|11|1}} (as {{lang|zh-as|Legend 联想}})<br>[[Beijing]], China",
+      "edited_text": "Lenovo Group Limited, trading as Lenovo ( lə-NOH-voh, Chinese: 联想; pinyin: Liánxiǎng), is a Hong Kong–based Chinese multinational corporation and technology company specializing in designing, manufacturing, and marketing consumer electronics, personal computers, software, servers, converged and hyperconverged infrastructure solutions, and related enterprise infrastructure services. Its current smartphone brand is Motorola, while its former smartphone brands were Lenovo Vibe and ZUK Mobile.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Qualcomm",
+      "founding_year": 1985,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388183739",
+      "source_title": "Qualcomm",
+      "revision_timestamp_utc": "2026-11-26T23:24:18Z",
+      "founding_evidence": "{{start date and age|1985|7|1}}",
+      "edited_text": "The company develops and designs technologies for global communications and computing, including next-generation mobile networks, smart devices, and semiconductors — such as mobile processors and artificial intelligence chips. CDMA was later adopted as a 2G standard in North America, incorporating Qualcomm patents.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI17",
+    "sector": "sports",
+    "reviewed": false,
+    "target": {
+      "name": "Asics",
+      "founding_year": 1949,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388907778",
+      "source_title": "Asics",
+      "revision_timestamp_utc": "2026-11-30T21:02:13Z",
+      "founding_evidence": "{{start date and age|1949|09|1}}",
+      "edited_text": "ASICS Corporation (Japanese: 株式会社アシックス, Hepburn: Kabushiki gaisha Ashikkusu), commonly known as Asics (, or ), is a Japanese multinational sportswear company headquartered in Kobe, Hyōgo Prefecture. It manufactures athletic and lifestyle footwear, apparel and sports equipment, and is particularly known for its running shoes.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "New Balance",
+      "founding_year": 1906,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383882795",
+      "source_title": "New Balance",
+      "revision_timestamp_utc": "2026-11-05T09:19:59Z",
+      "founding_evidence": "{{start date and age|1906}}",
+      "edited_text": "New Balance Athletics, Inc. (NB) is an American multinational corporation specializing in athletic footwear, sportswear, and related accessories. Under Chandler’s direction, the company developed a reputation for innovative footwear construction, ergonomic design, and high-quality manufacturing.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Under Armour",
+      "founding_year": 1996,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388911351",
+      "source_title": "Under Armour",
+      "revision_timestamp_utc": "2026-11-30T21:28:57Z",
+      "founding_evidence": "{{Start date and age|September 25, 1996}}",
+      "edited_text": "Under Armour, Inc. is an American sportswear company that manufactures footwear and apparel headquartered in Baltimore, Maryland, United States.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI18",
+    "sector": "sports",
+    "reviewed": false,
+    "target": {
+      "name": "Nike, Inc.",
+      "founding_year": 1964,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388910209",
+      "source_title": "Nike, Inc.",
+      "revision_timestamp_utc": "2026-11-30T21:20:25Z",
+      "founding_evidence": "{{start date and age|1964|1|25}}",
+      "edited_text": "Nike, Inc. is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon. The company takes its name from Nike, the Greek goddess of victory.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Mizuno",
+      "founding_year": 1906,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1381118974",
+      "source_title": "Mizuno",
+      "revision_timestamp_utc": "2026-10-20T03:16:34Z",
+      "founding_evidence": "{{start date and age|1906|4|1}}",
+      "edited_text": "Today, Mizuno is a global corporation which makes a wide variety of sports equipment and sportswear for table tennis, boxing, badminton, golf, baseball, mixed martial arts, association football, gridiron football, futsal, judo, rugby, running, skiing, athletics, swimming, tennis, handball, volleyball and netball.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Brooks Sports",
+      "founding_year": 1914,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388912752",
+      "source_title": "Brooks Sports",
+      "revision_timestamp_utc": "2026-11-30T21:39:15Z",
+      "founding_evidence": "{{Start date and age|1914}} in [[Philadelphia]], Pennsylvania",
+      "edited_text": "Brooks Sports, Inc., also known as Brooks Running, is an American sports equipment company that designs and markets high-performance men's and women's sneakers, clothing, and accessories. Headquartered in Seattle, Washington, Brooks products are available in 60 countries worldwide.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI19",
+    "sector": "sports",
+    "reviewed": false,
+    "target": {
+      "name": "Amer Sports",
+      "founding_year": 1950,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386597029",
+      "source_title": "Amer Sports",
+      "revision_timestamp_utc": "2026-11-19T10:45:58Z",
+      "founding_evidence": "{{Start date and age|1950}}",
+      "edited_text": "Amer Sports, Inc. is a Finnish multinational sporting equipment division based in Helsinki, Finland. Amer Sports owns a portfolio of companies, including Atomic, Arc'teryx, Armada, Peak Performance, Salomon, and Wilson, among others.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Canada Goose Inc.",
+      "founding_year": 1957,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388120850",
+      "source_title": "Canada Goose Inc.",
+      "revision_timestamp_utc": "2026-11-26T18:11:14Z",
+      "founding_evidence": "{{start date and age|1957}}",
+      "edited_text": "Canada Goose Inc. is a Canadian holding company of winter clothing manufacturers.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Skechers",
+      "founding_year": 1992,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388934221",
+      "source_title": "Skechers",
+      "revision_timestamp_utc": "2026-12-01T00:18:56Z",
+      "founding_evidence": "{{Start date and age|1992}}",
+      "edited_text": "Skechers U.S.A., Inc. is an American multinational footwear and apparel manufacturing company.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI20",
+    "sector": "sports",
+    "reviewed": false,
+    "target": {
+      "name": "Columbia Sportswear",
+      "founding_year": 1938,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387264238",
+      "source_title": "Columbia Sportswear",
+      "revision_timestamp_utc": "2026-11-23T05:43:35Z",
+      "founding_evidence": "{{start date and age|1938}}",
+      "edited_text": "The Columbia Sportswear Company is an American company that manufactures and distributes outerwear, sportswear, and footwear, as well as headgear, camping equipment, ski apparel, and outerwear accessories. The company is headquartered in Cedar Mill, an unincorporated area in Washington County, Oregon, in the Portland metropolitan area near Beaverton.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Saucony",
+      "founding_year": 1898,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388922532",
+      "source_title": "Saucony",
+      "revision_timestamp_utc": "2026-11-30T22:45:20Z",
+      "founding_evidence": "{{start date and age|1898}}<br>[[Kutztown, Pennsylvania]], U.S.",
+      "edited_text": "Saucony ( sock-a-knee) is an American brand of athletic footwear and apparel. Products commercialized by Saucony include footwear and clothing ranges, such as athletic shoes, jackets, hoodies, T-shirts, sweatpants, shorts, and socks.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Puma",
+      "founding_year": 1948,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1383883261",
+      "source_title": "Puma (brand)",
+      "revision_timestamp_utc": "2026-11-05T09:24:51Z",
+      "founding_evidence": "{{start date and age|1948}}",
+      "edited_text": "Puma SE is a German athletic apparel and footwear corporation headquartered in Herzogenaurach, Bavaria, Germany.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI21",
+    "sector": "retail",
+    "reviewed": false,
+    "target": {
+      "name": "Whole Foods Market",
+      "founding_year": 1980,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388911648",
+      "source_title": "Whole Foods Market",
+      "revision_timestamp_utc": "2026-11-30T21:31:08Z",
+      "founding_evidence": "{{Start date and age|1980|9|20}}",
+      "edited_text": "Whole Foods Market, Inc. (colloquially referred to as simply Whole Foods) is an American multinational supermarket chain headquartered in Austin, Texas, which generally sells whole food products free from hydrogenated fats and artificial colors, flavors, and preservatives. A USDA Certified Organic grocer in the United States, the chain is popularly known for its organic selections.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Tesco",
+      "founding_year": 1919,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386003964",
+      "source_title": "Tesco",
+      "revision_timestamp_utc": "2026-11-16T09:39:17Z",
+      "founding_evidence": "{{Start date and age|df=yes|1919}}<br /> [[Hackney, London]], England, UK",
+      "edited_text": "Tesco PLC is a British multinational groceries and general merchandise retailer headquartered in the United Kingdom at its head offices in Welwyn Garden City, England. It is the market leader of groceries in the UK (where it has a market share of around 28.4%).",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Williams-Sonoma, Inc.",
+      "founding_year": 1956,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1374460555",
+      "source_title": "Williams-Sonoma, Inc.",
+      "revision_timestamp_utc": "2026-09-12T04:45:55Z",
+      "founding_evidence": "{{Start date and age|1956}}",
+      "edited_text": "Williams-Sonoma, Inc., is an American publicly traded consumer retail company that sells kitchenware and home furnishings. The company has 625 brick and mortar stores and distributes to more than 60 countries, with brands including Williams Sonoma, Williams Sonoma Home, Pottery Barn, Pottery Barn Kids, PBteen, West Elm, Mark and Graham, Dormify, and Rejuvenation.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI22",
+    "sector": "retail",
+    "reviewed": false,
+    "target": {
+      "name": "Carrefour",
+      "founding_year": 1958,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388908345",
+      "source_title": "Carrefour",
+      "revision_timestamp_utc": "2026-11-30T21:06:44Z",
+      "founding_evidence": "{{start date and age|df=yes|1958|1|1}}",
+      "edited_text": "Carrefour Group, S.A. (French: Groupe Carrefour, [kaʁfuʁ] ) is a French multinational retail and wholesaling corporation headquartered in Massy, France.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Costco",
+      "founding_year": 1983,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388947204",
+      "source_title": "Costco",
+      "revision_timestamp_utc": "2026-12-01T01:50:20Z",
+      "founding_evidence": "{{Start date and age|1983|09|15}} in Seattle",
+      "edited_text": "Costco Wholesale Corporation is an American multinational corporation that operates a chain of membership-only big-box warehouse club retail stores. Costco's worldwide headquarters are in Issaquah, Washington, an eastern suburb of Seattle.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Wayfair",
+      "founding_year": 2002,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388923781",
+      "source_title": "Wayfair",
+      "revision_timestamp_utc": "2026-11-30T22:54:00Z",
+      "founding_evidence": "{{start date and age|2002|8}}",
+      "edited_text": "Wayfair Inc. is an American multinational e-commerce company based in Boston, Massachusetts that sells furniture and home goods online. The company maintains international operations, including locations in North America and in Canada, Ireland, China and the United Kingdom.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI23",
+    "sector": "retail",
+    "reviewed": false,
+    "target": {
+      "name": "Walmart",
+      "founding_year": 1962,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388486707",
+      "source_title": "Walmart",
+      "revision_timestamp_utc": "2026-11-28T10:51:41Z",
+      "founding_evidence": "{{Start date and age|1962|7|2}}, in [[Rogers, Arkansas]], U.S.",
+      "edited_text": "Walmart Inc. is an American multinational omnichannel retail corporation that operates a chain of hypermarkets (also called supercenters), discount department stores, grocery stores, pharmacies, gas stations, and e-commerce platforms in the United States and 19 other countries. The company is ranked two in the Fortune 500 and Fortune Global 500.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Lowe's",
+      "founding_year": 1921,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388616788",
+      "source_title": "Lowe's",
+      "revision_timestamp_utc": "2026-11-29T01:43:05Z",
+      "founding_evidence": "{{start date and age|1921|3|25}}, in [[North Wilkesboro, North Carolina]], United States",
+      "edited_text": "Lowe's Companies, Inc. ( LOHZ) is an American retail company specializing in home improvement. Headquartered in Mooresville, North Carolina, the company operates a chain of retail stores in the United States.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Home Depot",
+      "founding_year": 1978,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387904722",
+      "source_title": "Home Depot",
+      "revision_timestamp_utc": "2026-11-25T23:19:54Z",
+      "founding_evidence": "{{Start date and age|1978|2|6}} in [[Marietta, Georgia]], U.S.",
+      "edited_text": "The Home Depot, Inc. is an American multinational home improvement retail corporation which sells tools, construction products, building materials, appliances, and services including fuel and transportation rentals. Home Depot is the largest home improvement specialty retailer in the United States.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI24",
+    "sector": "retail",
+    "reviewed": false,
+    "target": {
+      "name": "Best Buy",
+      "founding_year": 1966,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388783616",
+      "source_title": "Best Buy",
+      "revision_timestamp_utc": "2026-11-30T02:16:26Z",
+      "founding_evidence": "{{start date and age|1966|8|22}} in [[St. Paul, Minnesota]], U.S., as Sound of Music",
+      "edited_text": "Best Buy Co., Inc. is an American multinational consumer electronics retailer headquartered in Richfield, Minnesota. Best Buy also operates the Best Buy Mobile and Insignia brands in North America, plus Five Star in China.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "7-Eleven",
+      "founding_year": 1927,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388288394",
+      "source_title": "7-Eleven",
+      "revision_timestamp_utc": "2026-11-27T12:28:46Z",
+      "founding_evidence": "{{Start date and age|1927}} (as Southland Ice Company)",
+      "edited_text": "7-Eleven, Inc. is an American convenience store chain headquartered in Irving, Texas. It is a wholly owned subsidiary of Seven-Eleven Japan, which is owned by Seven & I Holdings, a Japanese retail holding company.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "IKEA",
+      "founding_year": 1943,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388223850",
+      "source_title": "IKEA",
+      "revision_timestamp_utc": "2026-11-27T03:55:49Z",
+      "founding_evidence": "{{Start date and age|df=yes|1943|7|28}} in Sweden",
+      "edited_text": "The company is primarily known for its modernist furniture designs, simple approach to interior design, and immersive shopping concept, based around decorated room settings within big-box stores, where customers can interact with products. In addition, the firm is known for its ready-to-assemble model of furniture sales, continuous product development, and attention to cost control, elements which have allowed IKEA to establish lower prices than its competitors.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI25",
+    "sector": "restaurant",
+    "reviewed": false,
+    "target": {
+      "name": "Baskin-Robbins",
+      "founding_year": 1945,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388253227",
+      "source_title": "Baskin-Robbins",
+      "revision_timestamp_utc": "2026-11-27T08:01:57Z",
+      "founding_evidence": "{{Start date and age|1945}} (as Snowbird Ice Cream)<br>[[Glendale, California]], U.S.",
+      "edited_text": "Baskin-Robbins, Inc. is an American multinational chain of ice cream and cake specialty shops owned by Inspire Brands. Its headquarters are in Canton, Massachusetts, and shared with sibling brand Dunkin' Donuts.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Subway",
+      "founding_year": 1965,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388476448",
+      "source_title": "Subway (restaurant)",
+      "revision_timestamp_utc": "2026-11-28T09:29:15Z",
+      "founding_evidence": "{{Start date and age|1965|8|28}} in [[Bridgeport, Connecticut]], U.S.",
+      "edited_text": "Subway IP LLC, trading as Subway, is an American multinational fast food restaurant franchise that specializes in made-to-order submarine sandwiches (subs) and wraps. More than half its locations (21,796 or 61.1%) are in the United States.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Shake Shack",
+      "founding_year": 2004,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387856398",
+      "source_title": "Shake Shack",
+      "revision_timestamp_utc": "2026-11-25T19:35:16Z",
+      "founding_evidence": "{{start date and age|2004|7}}, in New York City, United States",
+      "edited_text": "Shake Shack is an American multinational fast casual restaurant chain based in New York City.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI26",
+    "sector": "restaurant",
+    "reviewed": false,
+    "target": {
+      "name": "Cracker Barrel",
+      "founding_year": 1969,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388975086",
+      "source_title": "Cracker Barrel",
+      "revision_timestamp_utc": "2026-12-01T04:37:58Z",
+      "founding_evidence": "{{Start date and age|1969|09|19}}",
+      "edited_text": "CBOCS Properties, Inc., doing business as Cracker Barrel, is an American chain of restaurant and gift stores with a Southern country theme. Cracker Barrel's menu is based on traditional Southern cuisine, with appearance and decor designed to resemble an old-fashioned general store.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Sonic Drive-In",
+      "founding_year": 1953,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384915498",
+      "source_title": "Sonic Drive-In",
+      "revision_timestamp_utc": "2026-11-10T20:02:16Z",
+      "founding_evidence": "{{start date and age|1953|6|18}}, in [[Shawnee, Oklahoma]], U.S. (as Top Hat Drive-In)",
+      "edited_text": "Sonic is known for its use of carhops on roller skates at some locations, and hosts an annual competition in most locations to determine the top skating carhop in the company. The company's core products include the \"Chili Cheese Coney\", \"Sonic Cheeseburger Combo\", \"Sonic Blasts\", \"Master Shakes\", and \"Wacky Pack Kids Meals\".",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "LongHorn Steakhouse",
+      "founding_year": 1981,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386325011",
+      "source_title": "LongHorn Steakhouse",
+      "revision_timestamp_utc": "2026-11-17T23:04:53Z",
+      "founding_evidence": "{{Start date and age|1981|8|10}} in [[Atlanta]], Georgia",
+      "edited_text": "RARE Hospitality Management, LLC. doing business as LongHorn Steakhouse, is an American casual dining restaurant chain owned and operated by Darden Restaurants, headquartered in Orlando, Florida.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI27",
+    "sector": "restaurant",
+    "reviewed": false,
+    "target": {
+      "name": "Five Guys",
+      "founding_year": 1986,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388343874",
+      "source_title": "Five Guys",
+      "revision_timestamp_utc": "2026-11-27T19:09:00Z",
+      "founding_evidence": "{{ubl|{{start date and age|1986}} [[Arlington County, Virginia|Arlington, Virginia]], United States}}",
+      "edited_text": "Five Guys Enterprises, LLC (doing business as Five Guys Burgers and Fries and Five Guys) is an American multinational fast casual restaurant chain focused on hamburgers, hot dogs, and french fries.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses. Omitted a relative-time sentence whose reference event was outside the excerpt.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Starbucks",
+      "founding_year": 1971,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388910995",
+      "source_title": "Starbucks",
+      "revision_timestamp_utc": "2026-11-30T21:26:07Z",
+      "founding_evidence": "{{Start date and age|1971|03|30}}, in [[Pike Place Market]], [[Elliott Bay]], Seattle, Washington, U.S.",
+      "edited_text": "Starbucks Corporation is an American multinational chain of coffeehouses and roastery reserves headquartered in Seattle, Washington. Of Starbucks' U.S.-based stores, over 8,900 are company-operated, while the remainder are licensed.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Applebee's",
+      "founding_year": 1980,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388907751",
+      "source_title": "Applebee's",
+      "revision_timestamp_utc": "2026-11-30T21:02:02Z",
+      "founding_evidence": "{{Start date and age|1980|11|19}}<br />[[Atlanta]], Georgia, U.S.",
+      "edited_text": "Applebee's Restaurants LLC. is an American company that develops, franchises, and operates the Applebee's Neighborhood Grill + Bar restaurant chain. Applebee's focuses on casual dining, with mainstream American dishes such as salads, chicken, burgers, and \"riblets\" (Applebee's signature dish).",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI28",
+    "sector": "restaurant",
+    "reviewed": false,
+    "target": {
+      "name": "Tim Hortons",
+      "founding_year": 1964,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387120870",
+      "source_title": "Tim Hortons",
+      "revision_timestamp_utc": "2026-11-22T17:24:23Z",
+      "founding_evidence": "{{start date and age|1964|5|17}}",
+      "edited_text": "Tim Hortons Inc., known colloquially as Tim's, Timmies or Timmy's, is a Canadian multinational coffeehouse and restaurant chain with headquarters in Toronto, serving coffee, donuts, sandwiches, breakfast egg muffins and other fast-food items. It is Canada's largest quick-service restaurant chain, with 6,043 restaurants across 14 countries.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Panda Express",
+      "founding_year": 1983,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388924886",
+      "source_title": "Panda Express",
+      "revision_timestamp_utc": "2026-11-30T23:02:21Z",
+      "founding_evidence": "{{start date and age|1983|10}}<br>in [[Glendale, California]], U.S.",
+      "edited_text": "Panda Express is an American fast-food restaurant chain that specializes in American Chinese cuisine. With over 2,400 locations, it is the largest Asian-segment restaurant chain in the United States, and is mainly located in North America and Asia.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Raising Cane's Chicken Fingers",
+      "founding_year": 1996,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1384984693",
+      "source_title": "Raising Cane's Chicken Fingers",
+      "revision_timestamp_utc": "2026-11-11T06:05:02Z",
+      "founding_evidence": "{{Start date and age|1996|8|28}}",
+      "edited_text": "Raising Cane's Restaurants, LLC, doing business as Raising Cane's Chicken Fingers (commonly referred to as Raising Cane's or Cane's), is an American fast-food chain specializing in chicken fingers.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI29",
+    "sector": "industry",
+    "reviewed": false,
+    "target": {
+      "name": "Bosch",
+      "founding_year": 1886,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388908199",
+      "source_title": "Bosch (company)",
+      "revision_timestamp_utc": "2026-11-30T21:05:37Z",
+      "founding_evidence": "{{start date and age|df=yes|1886|11|15}}",
+      "edited_text": "It is 94 percent owned by the Robert Bosch Stiftung, a charitable institution. Although the charity is funded by owning the vast majority of shares, it has no voting rights and is involved in health and social causes unrelated to Bosch's business.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "John Deere",
+      "founding_year": 1837,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387589355",
+      "source_title": "John Deere",
+      "revision_timestamp_utc": "2026-11-24T18:21:00Z",
+      "founding_evidence": "{{Start date and age|1837}}, in [[Grand Detour, Illinois]], U.S.",
+      "edited_text": "Deere & Company (doing business as John Deere), is an American corporation that manufactures agricultural machinery, heavy equipment, forestry machinery, diesel engines, drivetrains (axles, transmissions, gearboxes) used in heavy equipment and lawn care equipment. Deere & Company is listed on the New York Stock Exchange under the symbol DE.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Komatsu Limited",
+      "founding_year": 1921,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388909582",
+      "source_title": "Komatsu Limited",
+      "revision_timestamp_utc": "2026-11-30T21:16:07Z",
+      "founding_evidence": "[[Komatsu, Ishikawa]] {{start date and age|df=yes|1921|05|13}}",
+      "edited_text": "Komatsu Ltd. (株式会社小松製作所, Kabushiki-gaisha Komatsu Seisakusho) or Komatsu (コマツ) is a Japanese multinational corporation that manufactures construction, mining, forestry and military heavy equipment, as well as diesel engines and industrial equipment like press machines, lasers and thermoelectric generators. Worldwide, the Komatsu Group consists of Komatsu Ltd. and 258 other companies (215 consolidated subsidiaries and 42 companies accounted for by the equity method).",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI30",
+    "sector": "industry",
+    "reviewed": false,
+    "target": {
+      "name": "Liebherr",
+      "founding_year": 1949,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1386665962",
+      "source_title": "Liebherr",
+      "revision_timestamp_utc": "2026-11-19T20:58:27Z",
+      "founding_evidence": "{{Start date and age|1949}}<br />[[Kirchdorf an der Iller]], West Germany",
+      "edited_text": "Liebherr consists of over 130 companies organized into 11 divisions: earthmoving, mining, mobile cranes, tower cranes, concrete technology, maritime cranes, aerospace and transportation systems, machine tools and automation systems, domestic appliances, and components. Isolde Liebherr and Willi Liebherr remain members of the administrative board and several other family members are actively involved in corporate management.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Siemens",
+      "founding_year": 1847,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388843141",
+      "source_title": "Siemens",
+      "revision_timestamp_utc": "2026-11-30T11:51:10Z",
+      "founding_evidence": "{{Start date and age|df=yes|1847|10|01}}<br />[[Berlin]], [[Kingdom of Prussia]]",
+      "edited_text": "Siemens AG (German pronunciation: [ˈziːməns] or [-mɛns]) is a German multinational company. It is focused on industrial automation, building automation, rail transport and health technology.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Hitachi",
+      "founding_year": 1910,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388919534",
+      "source_title": "Hitachi",
+      "revision_timestamp_utc": "2026-11-30T22:24:33Z",
+      "founding_evidence": "{{start date and age|1910}}<br />[[Hitachi, Ibaraki]], Japan",
+      "edited_text": "The company is active in various industries, including digital systems, power and renewable energy, railway systems, healthcare products, and financial systems. Hitachi is listed on the Tokyo Stock Exchange and is a key component of the Nikkei 225 and TOPIX Core30 indices.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI31",
+    "sector": "industry",
+    "reviewed": false,
+    "target": {
+      "name": "Schneider Electric",
+      "founding_year": 1836,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388065340",
+      "source_title": "Schneider Electric",
+      "revision_timestamp_utc": "2026-11-26T13:14:24Z",
+      "founding_evidence": "{{start date and age|1836|df=yes}}<br>(as [[Schneider & Cie]])",
+      "edited_text": "Schneider Electric SE is a French multinational corporation that specializes in energy technology, covering electrification, automation, and digitalization for industry and homes. Registered as a Societas Europaea, Schneider Electric is a Fortune Global 500 company, publicly traded on the Euronext Exchange, and is a component of the Euro Stoxx 50 stock market index.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Emerson Electric",
+      "founding_year": 1890,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388908873",
+      "source_title": "Emerson Electric",
+      "revision_timestamp_utc": "2026-11-30T21:10:55Z",
+      "founding_evidence": "{{Start date and age|1890|9|24}}",
+      "edited_text": "Emerson Electric Co., commonly known as Emerson, is an American multinational corporation headquartered in St. Louis, Missouri. The Fortune 500 company manufactures and delivers a range of industrial automation and control systems, climate control solutions, measurement and analytical instrumentation, and provides engineering services for industrial, commercial, and consumer markets.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "Caterpillar Inc.",
+      "founding_year": 1925,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1388908356",
+      "source_title": "Caterpillar Inc.",
+      "revision_timestamp_utc": "2026-11-30T21:06:53Z",
+      "founding_evidence": "{{Start date and age|1925|04|15}} in [[California]], U.S.",
+      "edited_text": "Caterpillar Inc. (often shortened to CAT) is an American manufacturer of construction, mining, and other engineering equipment. The company also licenses and markets a line of clothing and workwear boots under its Cat / Caterpillar name.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "base_id": "WIKI32",
+    "sector": "industry",
+    "reviewed": false,
+    "target": {
+      "name": "Honeywell",
+      "founding_year": 1906,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1387151149",
+      "source_title": "Honeywell",
+      "revision_timestamp_utc": "2026-11-22T20:13:07Z",
+      "founding_evidence": "{{start date and age|1906}} in [[Wabash, Indiana]], U.S.",
+      "edited_text": "Honeywell International Inc. was an American publicly traded, multinational automation corporation headquartered in Charlotte, North Carolina. It primarily operated in three areas of business: building automation, industrial automation, and energy and sustainability solutions (ESS).",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor1": {
+      "name": "Rockwell Automation",
+      "founding_year": 1903,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1378050179",
+      "source_title": "Rockwell Automation",
+      "revision_timestamp_utc": "2026-10-02T17:38:23Z",
+      "founding_evidence": "{{Start date and age|1903}}",
+      "edited_text": "Rockwell Automation, Inc. is an American provider of industrial automation and digital transformation technologies headquartered in Milwaukee, Wisconsin. Rockwell Automation employs approximately 27,000 people and has customers in more than 100 countries worldwide.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "donor2": {
+      "name": "AGCO",
+      "founding_year": 1990,
+      "revision_url": "https://en.wikipedia.org/wiki/Special:PermanentLink/1380873355",
+      "source_title": "AGCO",
+      "revision_timestamp_utc": "2026-10-18T13:36:09Z",
+      "founding_evidence": "{{Start date and age|1990}}",
+      "edited_text": "AGCO Corporation is an American agricultural machinery manufacturer headquartered in Duluth, Georgia, United States. AGCO designs, produces and sells tractors, combines, foragers, hay tools, self-propelled sprayers, smart farming technologies, seeding equipment, and tillage equipment.",
+      "edit_note": "Retained complete lead sentences without year numerals or founding/chronology wording. Excluded the infobox and remaining lead. Normalized whitespace and removed empty parentheses.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  }
+]

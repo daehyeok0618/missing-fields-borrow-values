@@ -1,0 +1,19 @@
+task,method,count,n,n_base,estimate,ci95_low,ci95_high
+Salary,route_correct,1152,1152,16,1.0,1.0,1.0
+Salary,route_found,1152,1152,16,1.0,1.0,1.0
+Salary,standard,808,1152,16,0.7013888888888888,0.6744791666666667,0.7265842013888888
+Salary,name_route_propose,1064,1152,16,0.923611111111111,0.9131944444444444,0.9340277777777778
+Salary,name_route_propose_verify,1152,1152,16,1.0,1.0,1.0
+Salary,gold_route_propose_verify,1152,1152,16,1.0,1.0,1.0
+Salary,name_route_schema_parser,1152,1152,16,1.0,1.0,1.0
+Salary,name_route_propose_verify - standard,,1152,16,0.2986111111111111,0.2734157986111111,0.3255208333333333
+Salary,name_route_propose_verify - gold_route_propose_verify,,1152,16,0.0,0.0,0.0
+Founding Year,route_correct,1152,1152,16,1.0,1.0,1.0
+Founding Year,route_found,1152,1152,16,1.0,1.0,1.0
+Founding Year,standard,604,1152,16,0.5243055555555556,0.5069444444444444,0.5425347222222222
+Founding Year,name_route_propose,782,1152,16,0.6788194444444444,0.6475694444444444,0.7118055555555556
+Founding Year,name_route_propose_verify,1124,1152,16,0.9756944444444444,0.9635416666666666,0.9861545138888888
+Founding Year,gold_route_propose_verify,1124,1152,16,0.9756944444444444,0.9635416666666666,0.9861545138888888
+Founding Year,name_route_schema_parser,1152,1152,16,1.0,1.0,1.0
+Founding Year,name_route_propose_verify - standard,,1152,16,0.4513888888888889,0.4305555555555556,0.4696180555555555
+Founding Year,name_route_propose_verify - gold_route_propose_verify,,1152,16,0.0,0.0,0.0

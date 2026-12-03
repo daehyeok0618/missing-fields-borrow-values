@@ -8,6 +8,7 @@ the script stops with an error if any value differs.
 Run from the repository root (after the analysis commands in README.md):
   python paper/analysis/paper_tables.py            # all tables and numbers
   python paper/analysis/paper_tables.py main       # Table 2 only (also: outcomes, probe, analysis)
+  python paper/analysis/paper_tables.py hw3        # verify the saved HW3 result tables against the runs
 """
 import csv
 import json
@@ -301,10 +302,33 @@ def probe_contrast(task, method, reference, group="all_conditions", mode="decisi
     return a - b, lo, hi
 
 
-PARTS = {"main": table_main, "outcomes": table_outcomes, "probe": table_probe, "analysis": analysis_numbers}
+def table_hw3():
+    sys.path.insert(0, str(ROOT))
+    from paper.analysis import hw3_analysis
+
+    for name, computed in hw3_analysis.analyze().items():
+        path = hw3_analysis.RESULTS / name
+        with path.open(encoding="utf-8", newline="") as stream:
+            reader = csv.DictReader(stream)
+            check(f"HW3 {name} columns", reader.fieldnames, hw3_analysis.csv_fields(computed))
+            saved = list(reader)
+        check(f"HW3 {name} row count", len(saved), len(computed))
+        for i, (actual, expected) in enumerate(zip(computed, saved, strict=True), start=2):
+            for field, value in expected.items():
+                got = actual.get(field)
+                check(f"HW3 {name}:{i} {field}", "" if got is None else str(got), value)
+        print(f"  {name}: {len(saved)} rows verified")
+
+
+HW2_PARTS = {"main": table_main, "outcomes": table_outcomes, "probe": table_probe, "analysis": analysis_numbers}
+PARTS = {**HW2_PARTS, "hw3": table_hw3}
 
 if __name__ == "__main__":
-    for name in (sys.argv[1:] or PARTS):
+    selected = sys.argv[1:] or list(HW2_PARTS)
+    for name in selected:
         PARTS[name]()
         print()
-    print(f"All {len(CHECKS)} values match the numbers printed in the paper.")
+    if "hw3" in selected:
+        print(f"All {len(CHECKS)} checks passed.")
+    else:
+        print(f"All {len(CHECKS)} values match the numbers printed in the paper.")
