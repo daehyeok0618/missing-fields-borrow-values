@@ -42,6 +42,7 @@ archives in `../hw3_runs/` (see the top-level README).
 | `wiki_articles_draft.json` | The 32 W2 article triples used in the run (despite the file name, this is the final version; its SHA-256 is checked by the notebook and by `paper/analysis/hw3_analysis.py`) |
 | `wiki_articles_source_audit.json` | Record of the AI-assisted source audit (96 pinned revisions, 32 target excerpts) |
 | `wiki_articles_review.csv` | The same 96 documents as a table, one row per document |
+| `llama_midpoint_check.py` | Run after the W1 notebook (not embedded in it): renders the W1 main inputs with the Llama chat template, checks every prompt against the input hash saved by the W1 run, and reports the Middle donor midpoint (50.42–50.87% for Salary, 50.47–50.86% for Founding Year). Needs `transformers` and the Llama tokenizer files, but no model weights or GPU. |
 
 The `.py` files here are the latest versions, which the W2 and W5 notebooks embed. The W1 and W4
 notebooks embed earlier versions of `runtime.py` (W1, W4) and `extraction.py` (W1). The code that
