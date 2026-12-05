@@ -54,5 +54,7 @@ Each W2 document is an edited excerpt of an English Wikipedia article. `wiki_art
 gives, for every excerpt, the article title and a permanent link to the revision it was taken from
 (`revision_url`). The excerpts are licensed under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like the Wikipedia text they adapt.
-Instead of the planned hand check, the excerpts and founding years were verified by an AI-assisted
-audit (`wiki_articles_source_audit.json`).
+Before the run, the excerpts and founding years were verified by an AI-assisted audit
+(`wiki_articles_source_audit.json`). After the run, every edit was also checked by hand against the
+pinned revisions. The audit file records `"human_review_completed": false` because it describes the
+state at the time of the run; the W2 notebook checks this value, so it is left unchanged.
